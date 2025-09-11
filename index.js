@@ -137,15 +137,3 @@ app.listen(port, () => {
   console.log(`Exmple app listening on port ${port}`);
 });
 
-
-
-
-
-
-
-
-// https://i.ibb.co.com/RpD8zHk7/2.png
-// https://i.ibb.co.com/tpfv9Hr8/3.png
-//
-//
-// 
