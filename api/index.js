@@ -133,8 +133,8 @@ app.get('/', (req, res) => {
   res.send('Hello World! this is my first node mongo crud serverrr');
 });
 
-app.listen(port, () => {
-  console.log(`Exmple app listening on port ${port}`);
-});
+// app.listen(port, () => {
+//   console.log(`Exmple app listening on port ${port}`);
+// });
 
-
+module.exports = app;
